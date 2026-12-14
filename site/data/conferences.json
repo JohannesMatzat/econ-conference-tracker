@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:48:00+01:00",
-  "run_date": "2026-11-26",
+  "generated_at": "2026-12-14T16:38:26+01:00",
+  "run_date": "2026-12-14",
   "fields": [
     "Development Economics",
     "Economic History",
@@ -12,8 +12,8 @@
     "Spatial & Geoeconomics"
   ],
   "counts": {
-    "total": 90,
-    "open": 26,
+    "total": 91,
+    "open": 27,
     "non_active": 64
   },
   "public_columns": [
@@ -204,6 +204,25 @@
       "submission_deadline_primary": "2026-12-14",
       "submission_deadlines_text": "2026-12-14 [submission]",
       "submission_type": "",
+      "open_call_status": "open",
+      "year": "2027"
+    },
+    {
+      "conference_name": "Bocconi–Columbia Conference in Political Science and Political Economy",
+      "canonical_name": "Bocconi–Columbia Conference in Political Science and Political Economy",
+      "field": "Political Economy & Public Economics",
+      "subfield": "Political science and political economy",
+      "event_type": "conference",
+      "official_website": "https://bocconi-columbia-conference.github.io/",
+      "city": "Milan",
+      "country": "Italy",
+      "location_text": "Bocconi University, Milan, Italy",
+      "conference_start_date": "2027-06-08",
+      "conference_end_date": "2027-06-09",
+      "conference_dates_text": "8–9 June 2027",
+      "submission_deadline_primary": "2026-12-15",
+      "submission_deadlines_text": "15 December 2026 [full paper or extended abstract of at least 500 words]",
+      "submission_type": "either",
       "open_call_status": "open",
       "year": "2027"
     },
@@ -1916,6 +1935,25 @@
       "submission_deadline_primary": "2026-12-14",
       "submission_deadlines_text": "2026-12-14 [submission]",
       "submission_type": "",
+      "open_call_status": "open",
+      "year": "2027"
+    },
+    {
+      "conference_name": "Bocconi–Columbia Conference in Political Science and Political Economy",
+      "canonical_name": "Bocconi–Columbia Conference in Political Science and Political Economy",
+      "field": "Political Economy & Public Economics",
+      "subfield": "Political science and political economy",
+      "event_type": "conference",
+      "official_website": "https://bocconi-columbia-conference.github.io/",
+      "city": "Milan",
+      "country": "Italy",
+      "location_text": "Bocconi University, Milan, Italy",
+      "conference_start_date": "2027-06-08",
+      "conference_end_date": "2027-06-09",
+      "conference_dates_text": "8–9 June 2027",
+      "submission_deadline_primary": "2026-12-15",
+      "submission_deadlines_text": "15 December 2026 [full paper or extended abstract of at least 500 words]",
+      "submission_type": "either",
       "open_call_status": "open",
       "year": "2027"
     },
